@@ -56,6 +56,8 @@ Select an object to see its settings on the right.
 - Ctrl+G groups, Ctrl+Shift+G ungroups. Double-click a group to work inside it.
 - Ctrl+] and Ctrl+[ move an object forward or backward. You can also drag rows in the Layers panel.
 - Ctrl+Z / Ctrl+Y undo and redo. Ctrl+D duplicates.
+- Ctrl+C / Ctrl+X / Ctrl+V copy, cut and paste. The clipboard is shared between tabs, so
+  objects can be copied from one label into another; pictures come along with them.
 
 ### Resizing with modifier keys
 
