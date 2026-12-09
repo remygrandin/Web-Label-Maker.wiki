@@ -48,8 +48,8 @@ Press **Print**.
 - **Offset:** shifts the print across the tape if it sits off-centre.
 - **Export PNG** saves the 1-bit image instead of printing.
 - **Cancel print** appears while a job is running. It stops sending labels and tells the
-  printer to stop; the tape is then fed out and cut. Whether the label being printed
-  stops part-way or finishes depends on the printer.
+  printer to stop; the tape is then fed out and cut. On the PT-E560BT the label being
+  printed still finishes, and one more may follow if it had already been sent.
 
 If the loaded tape does not match the label, the dialog says so and offers *Print anyway*.
 
