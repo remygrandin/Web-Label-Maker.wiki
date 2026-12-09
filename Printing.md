@@ -47,6 +47,8 @@ Press **Print**.
 - **Cut after each label**, **Half cut** and **Chain print** depend on the printer.
 - **Offset:** shifts the print across the tape if it sits off-centre.
 - **Export PNG** saves the 1-bit image instead of printing.
+- **Cancel print** appears while a job is running. It stops sending labels; the one
+  already in the printer still comes out, then the tape is fed and cut.
 
 If the loaded tape does not match the label, the dialog says so and offers *Print anyway*.
 
