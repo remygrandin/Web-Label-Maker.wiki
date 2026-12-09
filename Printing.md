@@ -36,7 +36,7 @@ loaded cassette in one click.
 
 ## Printing a label
 
-Press **Print**.
+Press **Print**, or Ctrl+P.
 
 ![The print dialog](images/print-dialog.png)
 
